@@ -18,6 +18,8 @@ python analysis/contrast_timing/run_contrasts.py --help
 
 The analyses require prepared epochs, event metadata, or source-space estimates generated separately from the source recordings. The repository provides analysis scripts and atlas definitions for inspection.
 
+Group-level data to reproduce the reported results will be made publicly available upon publication.
+
 ## Source recordings
 
 Obtain the recordings and data-use terms through the [COGITATE Experiment 1 data release](https://www.arc-cogitate.com/data-bundles/).
