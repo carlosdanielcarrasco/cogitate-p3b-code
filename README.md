@@ -16,7 +16,7 @@ export PYTHONPATH="$(find "$PWD/analysis" -type d | paste -sd : -)"
 python analysis/contrast_timing/run_contrasts.py --help
 ```
 
-The analyses require prepared epochs, event metadata, or source-space estimates generated separately from the source recordings. The repository provides analysis scripts and atlas definitions for inspection. A full rerun from raw recordings has not been validated from this snapshot.
+The analyses require prepared epochs, event metadata, or source-space estimates generated separately from the source recordings. The repository provides analysis scripts and atlas definitions for inspection.
 
 ## Source recordings
 
