@@ -1,0 +1,9 @@
+{
+  "Prefrontal": ["caudalmiddlefrontal", "rostralmiddlefrontal", "superiorfrontal", "frontalpole", "parsopercularis", "parsorbitalis", "parstriangularis", "lateralorbitofrontal", "medialorbitofrontal"],
+  "Insula / cingulate": ["insula", "caudalanteriorcingulate", "rostralanteriorcingulate", "posteriorcingulate", "isthmuscingulate"],
+  "Sensorimotor": ["precentral", "postcentral", "paracentral"],
+  "Parietal": ["inferiorparietal", "superiorparietal", "supramarginal", "precuneus"],
+  "Lateral temporal": ["bankssts", "superiortemporal", "middletemporal", "transversetemporal", "temporalpole"],
+  "Ventral visual": ["inferiortemporal", "fusiform", "lingual"],
+  "Medial temporal cortex": ["entorhinal", "parahippocampal"]
+}
